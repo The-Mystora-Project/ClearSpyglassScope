@@ -1,9 +1,9 @@
 {
   "pack": {
-    "pack_format": 94,
-    "supported_formats": [16, 94],
+    "pack_format": 97.1,
+    "supported_formats": [16, 97.1],
     "min_format": 16,
-    "max_format": 94,
+    "max_format": 97.1,
     "description": "This resource pack makes the view through a spyglass scope clear while keeping the decorative border intact. Compatible with Minecraft 26.3 and earlier versions."
   }
 }
